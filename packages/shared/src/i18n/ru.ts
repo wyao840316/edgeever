@@ -1207,7 +1207,6 @@ export const ru = {
       },
     },
     imageCompressionTitle: "Сжимать изображения в заметках",
-    imageCompressionDescription: "Конвертировать большие изображения в WebP перед загрузкой, сохраняя ширину длинных скриншотов и пропуская небольшие или анимированные файлы. Отключите, чтобы всегда сохранять оригиналы.",
     imageCompressionAria: "Сжимать изображения в заметках",
     showDescendantNotesTitle: "Показывать заметки из вложенных блокнотов",
     showDescendantNotesAria: "Показывать в родительском блокноте заметки из вложенных блокнотов",
@@ -2212,6 +2211,7 @@ export const ru = {
     imageBuildSource: "Источник сборки образа",
     containerImageSources: {
       "official-ghcr": "GitHub Container Registry (GHCR)",
+      "official-cn-mirror": "Официальное зеркало для материкового Китая",
       custom: "Пользовательский образ",
       unknown: "Неизвестно",
     },

@@ -6,9 +6,6 @@ export const ru = {
     title: "Автор в X",
     tooltip: "Подписаться на автора в X (@tianma_if)",
   },
-  sponsor: {
-    title: "Угостить автора кофе",
-  },
   wechatImportSetup: {
     onboardingHint: "Включите расширение EdgeEver, чтобы сохранять чаты прямо из меню пересылки в другие приложения в WeChat.",
     title: "Импорт из WeChat",
